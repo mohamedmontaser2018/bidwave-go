@@ -1,0 +1,39 @@
+# Build artifacts
+/bin/
+/dist/
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+/server
+/server.exe
+/bidwave-go
+/bidwave-go.exe
+cmd/server/server
+cmd/server/server.exe
+
+# Test binaries and coverage
+*.test
+*.out
+coverage.*
+
+# Go build/module caches (should never live inside the repo anyway)
+/go-build-cache/
+/go-mod-cache/
+
+# Environment / secrets
+.env
+.env.*
+!.env.example
+
+# IDE / editor
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
